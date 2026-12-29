@@ -1,0 +1,111 @@
+# Награды за время онлайн. hours — сколько часов нужно, commands — команды от консоли (%player% — ник).
+# Если нужно другое — меняй commands (например, добавь give). ВАЖНО: время считается по статистике Minecraft (включая AFK).
+tiers:
+  h1:
+    hours: 1
+    name: "1 час"
+    icon: CLOCK
+    broadcast: false
+    desc:
+      - "5 000 коинов"
+    commands:
+      - "kecon give %player% coins 5000"
+  h2:
+    hours: 2
+    name: "2 часа"
+    icon: GOLD_NUGGET
+    broadcast: false
+    desc:
+      - "10 000 коинов"
+      - "Ключ LITE ×1"
+    commands:
+      - "kecon give %player% coins 10000"
+      - "kcase givekey %player% lite 1"
+  h5:
+    hours: 5
+    name: "5 часов"
+    icon: IRON_INGOT
+    broadcast: false
+    desc:
+      - "25 000 коинов"
+    commands:
+      - "kecon give %player% coins 25000"
+  h10:
+    hours: 10
+    name: "10 часов"
+    icon: GOLD_INGOT
+    broadcast: false
+    desc:
+      - "50 000 коинов"
+      - "Ключ LITE ×2"
+    commands:
+      - "kecon give %player% coins 50000"
+      - "kcase givekey %player% lite 2"
+  h20:
+    hours: 20
+    name: "20 часов"
+    icon: DIAMOND
+    broadcast: false
+    desc:
+      - "100 000 коинов"
+      - "8 алмазов"
+    commands:
+      - "kecon give %player% coins 100000"
+      - "give %player% minecraft:diamond 8"
+  h50:
+    hours: 50
+    name: "50 часов"
+    icon: EMERALD
+    broadcast: false
+    desc:
+      - "250 000 коинов"
+      - "Ключ LITE ×5"
+    commands:
+      - "kecon give %player% coins 250000"
+      - "kcase givekey %player% lite 5"
+  h100:
+    hours: 100
+    name: "100 часов"
+    icon: NETHERITE_INGOT
+    broadcast: true
+    desc:
+      - "500 000 коинов"
+      - "Ключ HARD ×1"
+    commands:
+      - "kecon give %player% coins 500000"
+      - "kcase givekey %player% hard 1"
+  h200:
+    hours: 200
+    name: "200 часов"
+    icon: BEACON
+    broadcast: true
+    desc:
+      - "1 000 000 коинов"
+      - "$1 донат-баланса"
+    commands:
+      - "kecon give %player% coins 1000000"
+      - "kecon give %player% donate 1"
+  h500:
+    hours: 500
+    name: "500 часов"
+    icon: NETHER_STAR
+    broadcast: true
+    desc:
+      - "2 500 000 коинов"
+      - "Ключ HARD ×2"
+      - "$3 донат-баланса"
+    commands:
+      - "kecon give %player% coins 2500000"
+      - "kcase givekey %player% hard 2"
+      - "kecon give %player% donate 3"
+  h1000:
+    hours: 1000
+    name: "1000 часов"
+    icon: DRAGON_EGG
+    broadcast: true
+    desc:
+      - "Привилегия КУЗЯ НАВСЕГДА"
+      - "5 000 000 коинов"
+    commands:
+      - "lp user %player% parent add kuzya"
+      - "kecon give %player% coins 5000000"
