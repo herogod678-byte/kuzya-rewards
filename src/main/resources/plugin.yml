@@ -1,0 +1,11 @@
+name: KuzyaRewards
+version: 1.0.0
+main: ru.kuzya.rewards.KuzyaRewards
+api-version: '1.21'
+description: Награды за время на сервере
+softdepend: [KuzyaShop, LuckPerms]
+commands:
+  rewards:
+    description: "Награды за время игры"
+    aliases: [награды, playtime]
+    usage: "/rewards"
